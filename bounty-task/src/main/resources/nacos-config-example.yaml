@@ -1,0 +1,24 @@
+# Nacos Config 配置示例
+# 在 Nacos 控制台创建配置文件：bounty-task-dev.yaml
+
+# OSS 配置（阿里云对象存储）
+oss:
+  # OSS Endpoint（地域节点）
+  # 示例：oss-cn-hangzhou.aliyuncs.com
+  endpoint: your-oss-endpoint
+  
+  # 访问密钥 ID
+  accessKeyId: your-access-key-id
+  
+  # 访问密钥密码
+  accessKeySecret: your-access-key-secret
+  
+  # Bucket 名称
+  bucketName: uni-bounty
+  
+  # 文件存储路径前缀
+  prefix: task-images/
+  
+  # 文件访问URL前缀（CDN域名或OSS域名）
+  # 示例：https://uni-bounty.oss-cn-hangzhou.aliyuncs.com
+  urlPrefix: https://your-bucket.oss-cn-hangzhou.aliyuncs.com
